@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/brand/mark.svg" alt="" width="64" height="64">
+  <img src="public/favicon.svg" alt="" width="72" height="72">
 </p>
 
 <h1 align="center">şarj.ist</h1>
